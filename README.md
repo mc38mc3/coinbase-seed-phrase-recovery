@@ -1,3 +1,3 @@
 # coinbase-seed
 
-Coinbase 
+Coinbase Wallet Seed Phrase 
