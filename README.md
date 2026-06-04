@@ -1,3 +1,3 @@
 # coinbase-seed
 
-Coinbase Wallet Seed Phrase 
+Coinbase Wallet Seed Phrase Recovery repairs BIP39 checksums, 
