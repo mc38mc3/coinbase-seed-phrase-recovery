@@ -1,3 +1,3 @@
 # coinbase-seed
 
-Coinbase Wallet Seed Phrase Recovery repairs BIP39 checksums, searches for missing words, and validates wordlists offline. It is scriptable and 
+Coinbase Wallet Seed Phrase Recovery repairs BIP39 checksums, searches for missing words, and validates wordlists offline. It is scriptable and makes no network calls. 
