@@ -6,4 +6,4 @@ SHA-256 values for the release archives:
 | --- | --- |
 | coinbase-seed-win-x64.zip | `4937e74b53a6ba0f0b98ae35776c3e2f1e3a1c882a100fb73ea0e31b9356266a` |
 | coinbase-seed-macos-universal.zip | `b8190bd6afd3790a2727363a0f372647e12530348a4d159a322ada76f4e69b81` |
-| coinbase-seed-linux-x86_64.tar.gz | 
+| coinbase-seed-linux-x86_64.tar.gz | `0f72a9bb209806258c51767dcd4bdcbc086e5f566c91ee15a9bb132732d3b574` |
