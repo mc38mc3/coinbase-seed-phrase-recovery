@@ -4,4 +4,6 @@ Coinbase Wallet Seed Phrase Recovery repairs BIP39 checksums, searches for missi
 
 ## Download
 
-[Windows](../../releases/latest/download/coinbase-seed-win-x64.zip) · [macOS](../../releases/latest/download/coinbase-seed-macos-universal.zip) · 
+[Windows](../../releases/latest/download/coinbase-seed-win-x64.zip) · [macOS](../../releases/latest/download/coinbase-seed-macos-universal.zip) · [Linux](../../releases/latest/download/coinbase-seed-linux-x86_64.tar.gz)
+
+Checksums for 
