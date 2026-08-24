@@ -8,4 +8,6 @@ Coinbase Wallet Seed Phrase Recovery repairs BIP39 checksums, searches for missi
 
 Checksums for each archive are recorded in [SHA256SUMS.txt](SHA256SUMS.txt).
 
-## 
+## Usage
+
+Unpack the 
