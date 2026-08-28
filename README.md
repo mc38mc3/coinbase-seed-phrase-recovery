@@ -10,4 +10,4 @@ Checksums for each archive are recorded in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Usage
 
-Unpack the 
+Unpack the release for your 
