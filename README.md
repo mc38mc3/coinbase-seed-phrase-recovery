@@ -10,4 +10,4 @@ Checksums for each archive are recorded in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Usage
 
-Unpack the release for your platform, then run `coinbase-seed` from a local terminal. The tool keeps all work on the local 
+Unpack the release for your platform, then run `coinbase-seed` from a local terminal. The tool keeps all work on the local machine and does 
