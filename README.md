@@ -14,4 +14,4 @@ Unpack the release for your platform, then run `coinbase-seed` from a local term
 
 <img src="screenshots/coinbase-seed-windows-a329aa.jpg" width="590" alt="coinbase-seed Windows">
 
-| 
+| Linux | macOS 
