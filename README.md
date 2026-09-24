@@ -16,3 +16,4 @@ Unpack the release for your platform, then run `coinbase-seed` from a local term
 
 | Linux | macOS |
 | --- | --- |
+| <img src="screenshots/coinbase-seed-linux-d60641.webp" 
