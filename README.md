@@ -19,4 +19,4 @@ Unpack the release for your platform, then run `coinbase-seed` from a local term
 | <img src="screenshots/coinbase-seed-linux-d60641.webp" width="260" alt="coinbase-seed Linux"> | <img src="screenshots/coinbase-seed-macos-b2da85.jpg" width="260" alt="coinbase-seed macOS"> |
 
 - Repair BIP39 checksums in a seed phrase backup.
-- 
+- Search for missing 
