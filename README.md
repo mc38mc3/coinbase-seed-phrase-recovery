@@ -20,4 +20,4 @@ Unpack the release for your platform, then run `coinbase-seed` from a local term
 
 - Repair BIP39 checksums in a seed phrase backup.
 - Search for missing words across candidate positions.
-- Validate 
+- Validate words against the 
