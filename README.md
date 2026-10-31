@@ -22,4 +22,6 @@ Unpack the release for your platform, then run `coinbase-seed` from a local term
 - Search for missing words across candidate positions.
 - Validate words against the standard BIP39 wordlist.
 
-## 
+## Output
+
+![coinbase-seed output 
