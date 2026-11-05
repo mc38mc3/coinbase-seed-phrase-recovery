@@ -24,4 +24,6 @@ Unpack the release for your platform, then run `coinbase-seed` from a local term
 
 ## Output
 
-![coinbase-seed output 
+![coinbase-seed output summary](screenshots/coinbase-seed-view1-72912b.webp)
+
+Each run 
