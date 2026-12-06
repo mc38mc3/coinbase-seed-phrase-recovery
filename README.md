@@ -30,4 +30,4 @@ Each run prints a concise status summary and writes results to the selected outp
 
 ## Limitations
 
-- Requires 
+- Requires known words and 
