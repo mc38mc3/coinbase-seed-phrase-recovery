@@ -31,4 +31,4 @@ Each run prints a concise status summary and writes results to the selected outp
 ## Limitations
 
 - Requires known words and their positions in the phrase.
-- 
+- Search time grows with 
