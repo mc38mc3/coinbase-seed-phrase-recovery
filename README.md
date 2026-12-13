@@ -32,4 +32,4 @@ Each run prints a concise status summary and writes results to the selected outp
 
 - Requires known words and their positions in the phrase.
 - Search time grows with the number of missing words.
-- 
+- Verify recovered phrases 
