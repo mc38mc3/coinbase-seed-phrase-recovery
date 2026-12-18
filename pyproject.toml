@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coinbase-seed-phrase-recovery"
+version = "1.0.0"
+description = "Offline BIP39 seed phrase recovery: checksum repair, missing-word search and wordlist validation."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["coinbase seed phrase", "coinbase seed recovery", "bip39"]
+
+[project.scripts]
+coinbase-seed = "app.main:main"
+
+[tool.setuptools]
+packages = ["app"]
